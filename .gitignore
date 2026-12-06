@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+mvp/data/
+.pg_key
+*.pdf.enc
+mvp/bin/pdftext

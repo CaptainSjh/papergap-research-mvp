@@ -1,0 +1,66 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 2 /Kids [4 0 R 6 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 391 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+16 TL
+(Dynamic graph neural networks: a survey) Tj
+T*
+(Graph representation learning has become a central tool for temporal link prediction.) Tj
+T*
+(Most dynamic graph models assume that the relation between structure and labels is stable over time.) Tj
+T*
+(This assumption is convenient for offline evaluation, but it is rarely checked on non-stationary data.) Tj
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 321 >>
+stream
+BT
+/F1 12 Tf
+72 720 Td
+16 TL
+(Current dynamic graph models) Tj
+T*
+(A key limitation is the lack of robustness under temporal distribution shift.) Tj
+T*
+(Future work should evaluate dynamic graph models under temporal distribution shift.) Tj
+T*
+(Existing benchmarks rarely cover long-horizon non-stationary graphs.) Tj
+ET
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000000791 00000 n 
+0000000917 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+1288
+%%EOF
