@@ -1,7 +1,1 @@
-待补：GitHub 临时公网链接
-
-建议仓库名：papergap-research-mvp
-推送完成后，把链接写成：
-https://github.com/<你的用户名>/papergap-research-mvp
-
-说明：当前环境没有 gh CLI / GitHub 登录，无法自动创建公网仓库；本目录已准备好可推送内容，按 `推送说明.md` 操作即可。
+https://github.com/CaptainSjh/papergap-research-mvp
