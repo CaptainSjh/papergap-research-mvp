@@ -1,5 +1,8 @@
 > 提交包说明：本目录为 06-MVP，代码版本 `mvp-0.9.2`；测试报告 v2.1；验收清单 v0.9；开发计划 v0.4。以下为 `mvp/README.md` 原文。
 
+> 在线原型（GitHub Pages）：https://captainsjh.github.io/papergap-research-mvp/
+
+
 # PaperGap Research · MVP
 
 从文献证据出发的选题工作台：上传文本层 PDF 或粘贴题录 → 逐页抽取线索句 → 跨文献识别正式缺口 / 待验证假设 → 生成带证据引用的候选选题与论证卡 → 导出最终选题报告、证据—结论表、审计包与综述提纲。

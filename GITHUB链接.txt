@@ -1,1 +1,2 @@
-https://github.com/CaptainSjh/papergap-research-mvp
+仓库：https://github.com/CaptainSjh/papergap-research-mvp
+原型直开：https://captainsjh.github.io/papergap-research-mvp/
